@@ -218,3 +218,6 @@ def risk_check(data: RiskCheckRequest):
         "recommendation": recommendation,
         "notes": data.notes,
     }
+@app.get("/health")
+def health():
+    return {"status": "ok"}
