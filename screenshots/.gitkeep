@@ -1,0 +1,16 @@
+# Place screenshot evidence in this folder.
+
+# Lab 08:
+# home_endpoint.png
+# students_endpoint.png
+# student_detail_endpoint.png
+# filter_endpoint.png
+# swagger_docs.png
+
+# Lab 09:
+# lab09_valid_low_risk.png
+# lab09_valid_medium_risk.png
+# lab09_valid_high_risk.png
+# lab09_missing_field_422.png
+# lab09_invalid_score_422.png
+# lab09_swagger_risk_check.png
